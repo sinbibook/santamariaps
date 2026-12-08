@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.0.0",
-    "generatedAt": "2026-12-08T07:42:27.713278018Z",
+    "version": "1.1.0",
+    "generatedAt": "2026-12-08T07:56:37.078536534Z",
     "templateType": "trip_j",
     "propertyId": "b321bf8b-c190-46f4-b930-7ae84a82b612",
     "homepageId": "01a24012-4604-7fe5-b0dc-1aa403d7ddf7"
@@ -5342,6 +5342,14 @@
                     "description": "",
                     "isSelected": true,
                     "blockId": "b8a1a8d7-9fa1-4731-b840-50e5776b8d69"
+                  },
+                  {
+                    "id": "01a254a7-84fa-706c-8cf1-96e335ef52a1",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a24012-4604-7fe5-b0dc-1aa403d7ddf7/landing_logo/1796716594084-aqbdql7m9c.png",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": "d4f81d55-76b5-4dd4-b236-a3b24a400659"
                   }
                 ]
               },
@@ -5361,6 +5369,23 @@
                   "blockId": "b8a1a8d7-9fa1-4731-b840-50e5776b8d69",
                   "propertyId": "b321bf8b-c190-46f4-b930-7ae84a82b612",
                   "propertyName": "가평 산타마리아 애견동반 독채 펜션"
+                },
+                {
+                  "order": 2,
+                  "domain": "dangdangi.kr",
+                  "images": [
+                    {
+                      "id": "01a254a7-8590-799c-acdb-cceea8a1b7ea",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a24012-4604-7fe5-b0dc-1aa403d7ddf7/landing_background/1796716594046-j9dppn6och.webp",
+                      "sortOrder": 1,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "d4f81d55-76b5-4dd4-b236-a3b24a400659"
+                    }
+                  ],
+                  "blockId": "d4f81d55-76b5-4dd4-b236-a3b24a400659",
+                  "propertyId": "9b013b85-d01d-4ef2-be4a-52fb15fbc4c0",
+                  "propertyName": "가평 댕댕이 애견 펜션 실버"
                 }
               ],
               "enabled": true
@@ -8945,42 +8970,6 @@
           ],
           "nameEn": "",
           "groupName": ""
-        },
-        {
-          "id": "8f9c21fe-81fd-4bab-8aaf-8142ce67630b",
-          "images": [ ]
-        },
-        {
-          "id": "0df9c1fe-1d46-4dc3-be60-49be32b73e1b",
-          "images": [ ]
-        },
-        {
-          "id": "6061559f-097c-4784-99ea-db9de4d2bb28",
-          "images": [ ]
-        },
-        {
-          "id": "e51d94a8-f946-4a50-8452-63cbf2fd9d1f",
-          "images": [ ]
-        },
-        {
-          "id": "a890f169-3a1b-4230-9c29-e43ed7ffd80c",
-          "images": [ ]
-        },
-        {
-          "id": "136aef59-2a95-4c1b-a22a-e948217882f5",
-          "images": [ ]
-        },
-        {
-          "id": "7ebf4cd3-2250-4996-a80f-1036636475ad",
-          "images": [ ]
-        },
-        {
-          "id": "d60b992b-7c29-4b4a-a603-0ef0bd942a1c",
-          "images": [ ]
-        },
-        {
-          "id": "39725b73-6fcf-4fff-b944-643f48542f03",
-          "images": [ ]
         }
       ],
       "footer": {
