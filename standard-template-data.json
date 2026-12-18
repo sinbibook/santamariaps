@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.3.0",
-    "generatedAt": "2026-12-14T02:36:09.969544042Z",
+    "version": "1.4.0",
+    "generatedAt": "2026-12-18T03:29:41.623563519Z",
     "templateType": "trip_j",
     "propertyId": "b321bf8b-c190-46f4-b930-7ae84a82b612",
     "homepageId": "01a24012-4604-7fe5-b0dc-1aa403d7ddf7"
@@ -77,7 +77,7 @@
         "name": "애견동반",
         "description": "",
         "usageGuide": "- 제한 견종: 중형견종, 대형견종, 중.대형견종믹스 및 공격성이심하거나 짖음이 심한 견(사전확인필수)\n- 제한 무게:10kg미만\n- 제한 마릿수: 최대인원2~4인객실 2마리까지, 최대인원6인객실 3마리까지\n- 애견입실료: 기본1견 1만5천원+마리당5천원(1박기준/현장결제)\n- 제공사항: 1견당 배변패드2장, 배변봉투2장\n※ 애견타월 개별 지참(객실용타월애견사용불가)\n※ 실내 매너밸트 착용 필수(배변배뇨로침구류오염시세탁비청구)\n※ 바베큐장 동반 가능, 애견 전용 수영장 이용\n※ 공용공간 오프리쉬 불가(가든&펫그라운드오프리쉬가능)\n※ 반려묘 동반불가",
-        "displayOrder": 1,
+        "displayOrder": 0,
         "images": [
           {
             "id": "01a24012-2e70-7fa9-8713-7c87a22b4057",
@@ -118,7 +118,7 @@
         "name": "개별바베큐",
         "description": "",
         "usageGuide": "- 이용 객실: 전 객실\n- 제공 구성: 웨버 가스 그릴 + 집기류는 객실 내 구비\n- 이용 장소: 객실 옆(베네치아,나폴리:객실에서 3m)\n- 이용 요금: 독채 객실[산타마리아, 산마르코, 산죠반니, 라벤나]: 1~6인 60,000원 / 7~10인 80,000원 / 11~15인 90,000원 / 16~20인 100,000원 / 그외 객실: 30,000원 (기본 가스 1개 제공/약 2~3시간 사용) (1박기준/현장결제)\n- 이용 시간: 17:00~23:00\n※ 가스 추가:5,000원\n※ 동계/우천/강풍 시 이용가능\n※ 그릴없이 바베큐장만 이용 시 그릴사용료 소형15,000원,대형(독채)30,000원 차감 (개별화기사용불가)\n※ 냉난기설치",
-        "displayOrder": 2,
+        "displayOrder": 1,
         "images": [
           {
             "id": "01a24012-2e58-7199-88e8-03010d634c7d",
@@ -159,7 +159,7 @@
         "name": "불멍",
         "description": "",
         "usageGuide": "- 이용 시간: 19:30 ~ 21:00\n- 이용 요금: 무료\n- 이용 장소: 펫그라운드(공동캠프파이어)\n- 개인용품, 외부장작 사용불가(오로라가루 가능)\n※ 주말만 운영",
-        "displayOrder": 3,
+        "displayOrder": 2,
         "images": [
           {
             "id": "01a24012-3103-7187-bd01-b7ece972eec5",
@@ -197,10 +197,10 @@
       },
       {
         "id": "01a24012-284f-72f9-a2de-02fe162d1c03",
-        "name": "개별 플레이그라운드",
+        "name": "개별 펫 플레이그라운드",
         "description": "반려견만을 위한 개별 플레이그라운드가 준비되어 있어,\n안전하고 자유롭게 뛰어놀 수 있습니다.",
         "usageGuide": "",
-        "displayOrder": 4,
+        "displayOrder": 3,
         "images": [
           {
             "id": "01a24012-3456-7670-808e-8d06d4d68109",
@@ -229,64 +229,72 @@
         ]
       },
       {
-        "id": "01a24012-2850-757c-8f74-232a95e5dc36",
-        "name": "라운지",
-        "description": "편안한 공간에서\n여행의 여유를 천천히 즐겨보세요.",
-        "usageGuide": "",
-        "displayOrder": 5,
+        "id": "1fa40f47-f82b-44b3-9760-09c572eff647",
+        "name": "공용수영장",
+        "description": "",
+        "usageGuide": "- 운영 기간: 26년 6월 5일 ~ 26년 9월 28일\n※ 기온에 따라 변동\n- 이용 요금: 무료\n- 이용 시간: 11:00~19:00\n- 이용 복장: 수영복, 래쉬가드, 수영모\n※ 미착용 시 퇴장/일반모자 불가\n- 온도: 냉수\n- 크기: 12m 7m 1.5m\n※ 수영장 내 반려견 입장 불가\n※ 나폴리동 투숙견은 보행만 가능\n※ 가까운 객실: 나폴리 1~7호\n※ 외부 음식 반입 및 취식 불가\n※ 튜브공기주입기, 탈수기, 건조대 구비\n※ 타월 개인 지참 (객실 타월 반출 및 애견 사용 금지)\n※ 우천 시 이용 가능",
+        "displayOrder": 4,
         "images": [
           {
-            "id": "01a24012-41a0-7222-b0c8-4308dbe16fcf",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24012-2850-757c-8f74-232a95e5dc36/main/1796371267449-d7xy73bxmr.jpg",
+            "id": "01a28725-f1cb-7188-9c2c-672dfdfee76e",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/1fa40f47-f82b-44b3-9760-09c572eff647/main/1797563739843-y7og621ybe.webp",
             "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a24012-4193-70aa-8736-c1f1a779ddb7",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24012-2850-757c-8f74-232a95e5dc36/main/1796371267509-v3n8e8jb0c.jpg",
+            "id": "01a28725-f1ce-76e5-bbd9-0212477fb199",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/1fa40f47-f82b-44b3-9760-09c572eff647/main/1797563739855-fdd1wy9jqt.webp",
             "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a24012-4236-7fce-8b3c-c9fa1e28b1f4",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24012-2850-757c-8f74-232a95e5dc36/main/1796371267650-8osdluwkm3.jpg",
+            "id": "01a28725-f4e7-7686-bbb2-aa82dd5ff544",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/1fa40f47-f82b-44b3-9760-09c572eff647/main/1797563739855-5tibhjdb23.webp",
             "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a24012-432c-7ae7-9759-f970d01bb33b",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24012-2850-757c-8f74-232a95e5dc36/main/1796371267747-h2smfu123o.jpg",
+            "id": "01a28725-f1ca-773f-a3ec-ab31a110f93d",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/1fa40f47-f82b-44b3-9760-09c572eff647/main/1797563739858-nozswb3dbk.webp",
             "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a24012-42d7-7116-beab-5e9890924e13",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24012-2850-757c-8f74-232a95e5dc36/main/1796371267836-lq3vgq0atv.jpg",
+            "id": "01a28725-f026-7e68-9733-3ed51f232c95",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/1fa40f47-f82b-44b3-9760-09c572eff647/main/1797563739849-0dte889vmk.webp",
             "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a24012-4330-7208-9643-39dccf30d89e",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24012-2850-757c-8f74-232a95e5dc36/main/1796371267965-hukwz6recf.jpg",
+            "id": "01a28725-f1cf-789f-85ca-5c4f8869243b",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/1fa40f47-f82b-44b3-9760-09c572eff647/main/1797563739862-7kcu527d61.webp",
             "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a24012-4413-7a68-85e2-9a3a5dfc2cb0",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24012-2850-757c-8f74-232a95e5dc36/main/1796371268086-awa9hhy4e7.jpg",
+            "id": "01a28725-f1c1-72ed-82f8-675e442ba9b4",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/1fa40f47-f82b-44b3-9760-09c572eff647/main/1797563739863-p0u6f45gzv.webp",
             "sortOrder": 6,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a28725-f1c0-7396-a25a-4b874839bd4e",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/1fa40f47-f82b-44b3-9760-09c572eff647/main/1797563739859-p0xi0d34py.webp",
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -298,7 +306,7 @@
         "name": "미용실",
         "description": "여행 중에도 반려견을 위한\n세심한 케어 서비스를 경험해보세요.",
         "usageGuide": "",
-        "displayOrder": 6,
+        "displayOrder": 5,
         "images": [
           {
             "id": "01a24012-43f1-724d-bdd9-2067a2248272",
@@ -343,36 +351,11 @@
         ]
       },
       {
-        "id": "01a24012-2850-748a-986b-f4380819e39d",
-        "name": "유료대여물품",
-        "description": "필요한 순간을 위한\n다양한 대여 서비스를 준비했습니다.",
-        "usageGuide": "",
-        "displayOrder": 7,
-        "images": [
-          {
-            "id": "01a24012-4095-73e4-92eb-792ce871b1c6",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24012-2850-748a-986b-f4380819e39d/main/1796371267103-ih4c9y5tbk.jpg",
-            "sortOrder": 0,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a24012-411c-7ff0-92db-90e250afad5b",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a24012-2850-748a-986b-f4380819e39d/main/1796371267386-xwovbmh6vx.jpg",
-            "sortOrder": 1,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          }
-        ]
-      },
-      {
         "id": "3fc2b936-0f3b-4827-a1c1-bc0ec59cfc55",
         "name": "부대시설",
         "description": "",
         "usageGuide": "[펫스위밍풀]\n- 운영 기간: 6월10일~10월 31일(기온에 따라 변동)\n- 이용 요금: 무료\n- 수영장 크기: 4m50 x 2m50, 물 높이 70cm\n※ 보호자 동반 관찰 필수\n\n[가든&펫그라운드]\n- 반려견 오프리쉬 가능(단,10kg미만소형견종)\n- 노키즈존(영유아입장불가)\n- 운영시간:사계절(10시~22시)\n- 입장제한:중형견종, 대형견종 및 중대형견종믹스, 입질이 심하거나 공격성이 심한 애견 및 관리자가 위험하다고 판단되는 애견\n※ 제한견종에 대한 자세한 사항은 현장 공지사항 확인",
-        "displayOrder": 8,
+        "displayOrder": 6,
         "images": [
           {
             "id": "01a2406d-1feb-7d1e-acfe-8674d3a0e8f2",
@@ -407,41 +390,81 @@
             "blockId": null
           },
           {
-            "id": "01a2406d-205d-7e01-a831-f6e0eb9a65c4",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3fc2b936-0f3b-4827-a1c1-bc0ec59cfc55/main/1796377222635-ykwylkmwsn.webp",
+            "id": "01a28725-ed07-747a-a4d3-765b94fda7d6",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3fc2b936-0f3b-4827-a1c1-bc0ec59cfc55/main/1797563737675-at5cdtgaqs.webp",
             "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a2406d-20ee-7112-8bdf-c0a1dcff6c3f",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3fc2b936-0f3b-4827-a1c1-bc0ec59cfc55/main/1796377222630-13fzjj2zv1.webp",
+            "id": "01a28728-cd99-76d5-bf27-342c0799c59d",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3fc2b936-0f3b-4827-a1c1-bc0ec59cfc55/main/1797563926541-ir9z6wo0yv.webp",
             "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a2406d-1fea-7673-96fa-95d52d58b8ab",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3fc2b936-0f3b-4827-a1c1-bc0ec59cfc55/main/1796377222641-6w5u9c0tgq.webp",
+            "id": "01a28728-cd9e-7a90-9cff-db8bd416ee5a",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3fc2b936-0f3b-4827-a1c1-bc0ec59cfc55/main/1797563926545-n4kwba5dnl.webp",
             "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a2406d-2010-71e0-923e-c404f8c95213",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3fc2b936-0f3b-4827-a1c1-bc0ec59cfc55/main/1796377222647-ghj7idhaqv.webp",
+            "id": "01a28728-cda3-79f7-9d1c-b870537fbcb2",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3fc2b936-0f3b-4827-a1c1-bc0ec59cfc55/main/1797563926547-tm393l0o6e.webp",
             "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a2406d-20ee-7d5d-a6e4-d72f9256db25",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3fc2b936-0f3b-4827-a1c1-bc0ec59cfc55/main/1796377222634-d4pg8rpffk.webp",
+            "id": "01a28728-cdb0-73dc-8571-63d5767432ae",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3fc2b936-0f3b-4827-a1c1-bc0ec59cfc55/main/1797563926548-mxpaakzjcy.webp",
             "sortOrder": 8,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a28728-cd92-7e69-8081-fbcbbf68fc25",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3fc2b936-0f3b-4827-a1c1-bc0ec59cfc55/main/1797563926551-xhgwooz7fe.webp",
+            "sortOrder": 9,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a28728-cd92-7c9e-8dc0-05b26b9289c0",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3fc2b936-0f3b-4827-a1c1-bc0ec59cfc55/main/1797563926552-3vwav0da28.webp",
+            "sortOrder": 10,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a28728-cbc3-79de-a7e8-5cbe07a018ea",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3fc2b936-0f3b-4827-a1c1-bc0ec59cfc55/main/1797563926553-otdyheqnlk.webp",
+            "sortOrder": 11,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a28728-cdaa-7f74-8ede-c42f11b98b37",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3fc2b936-0f3b-4827-a1c1-bc0ec59cfc55/main/1797563926557-zesh6issqb.webp",
+            "sortOrder": 12,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a28728-cda3-7ea5-a281-141a29e178f1",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/3fc2b936-0f3b-4827-a1c1-bc0ec59cfc55/main/1797563926555-07lve8huv4.webp",
+            "sortOrder": 13,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -453,7 +476,7 @@
         "name": "편의 및 주변 시설",
         "description": "",
         "usageGuide": "- 와이파이 보유\n- 넷플릭스 :개인계정\n- 넷플릭스 외 OTT 보유 여부: 미보유\n- 엘리베이터 미보유\n[매점]\n※ 운영 시간 10:00 ~ 21:00\n※ 판매품목 : 음료, 스넥, 가공식품, 공산품, 용품렌탈",
-        "displayOrder": 9,
+        "displayOrder": 7,
         "images": [
           {
             "id": "01a2406e-b5f3-78c7-a478-9719053ad708",
